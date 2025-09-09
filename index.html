@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="John Doe - Développeur Web Full Stack à Lyon. Création de sites web, applications et SEO.">
+    <title>John Doe - Développeur Web Full Stack</title>
+    <link rel="icon" href="images//favicon.png">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts - Nunito Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS personnalisé -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand text-uppercase fw-bold" href="index.html">JOHN DOE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-uppercase">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="realisations.html">Réalisations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Me contacter</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="container text-center text-white">
+                <h1 class="display-4 mb-4">Bonjour, je suis John Doe</h1>
+                <h2 class="h3 mb-4">Développeur web full stack</h2>
+                <a href="#about" class="btn btn-primary btn-lg">En savoir plus</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section À propos -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="text-center mb-5 text-uppercase">À propos</h2>
+                    <div class="blue-divider mx-auto mb-5"></div>
+                </div>
+            </div>
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4">
+                    <p>Passionné par l'informatique et les nouvelles technologies, j'ai suivi une formation d'<strong>intégrateur-développeur web</strong> au CEF. Au cours de cette formation, j'ai pu acquérir des bases solides pour travailler dans le domaine du <strong>développement web</strong>.</p>
+                    
+                    <p>Basé à Lyon, je suis en recherche d'une alternance au sein d'une agence digitale pour consolider ma formation de <strong>développeur web full stack</strong>.</p>
+                    
+                    <p>J'accorde une attention particulière à la qualité du code que j'écris et je respecte les bonnes pratiques du web.</p>
+                </div>
+                <div class="col-lg-6 mb-4">
+                    <img src="images/photo-profil.webp" alt="Portrait de John Doe, développeur web" class="img-fluid rounded shadow">
+                </div>
+            </div>
+            
+            <!-- Compétences -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h3 class="mb-4">Mes compétences</h3>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="skill-item">
+                        <h5>HTML5 90%</h5>
+                        <div class="progress">
+                            <div class="progress-bar bg-danger" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="skill-item">
+                        <h5>CSS3 80%</h5>
+                        <div class="progress">
+                            <div class="progress-bar bg-info" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="skill-item">
+                        <h5>JAVASCRIPT 70%</h5>
+                        <div class="progress">
+                            <div class="progress-bar bg-warning" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="skill-item">
+                        <h5>PHP 60%</h5>
+                        <div class="progress">
+                            <div class="progress-bar bg-success" style="width: 60%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-3">
+                    <div class="skill-item">
+                        <h5>REACT 50%</h5>
+                        <div class="progress">
+                            <div class="progress-bar" style="width: 50%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Colonne 1 -->
+                <div class="col-md-3 mb-4">
+                    <h5>John Doe</h5>
+                    <p>40 Rue Laure Diebold<br>
+                    69009 Lyon, France<br>
+                    Téléphone : 06 20 30 40 50</p>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" rel="nofollow" class="text-white me-3">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="nofollow" class="text-white me-3">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="nofollow" class="text-white">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Colonne 2 -->
+                <div class="col-md-3 mb-4">
+                    <h5>Liens utiles</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Accueil</a></li>
+                        <li><a href="#about" class="text-white-50">À propos</a></li>
+                        <li><a href="services.html" class="text-white-50">Services</a></li>
+                        <li><a href="contact.html" class="text-white-50">Me contacter</a></li>
+                        <li><a href="mentions-legales.html" class="text-white-50">Mentions légales</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Colonne 3 -->
+                <div class="col-md-3 mb-4">
+                    <h5>Mes dernières réalisations</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50">Fresh food</a></li>
+                        <li><a href="#" class="text-white-50">Restaurant Akira</a></li>
+                        <li><a href="#" class="text-white-50">Espace bien-être</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Colonne 4 -->
+                <div class="col-md-3 mb-4">
+                    <h5>Mes derniers articles</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50">Coder son site en HTML/CSS</a></li>
+                        <li><a href="#" class="text-white-50">Vendre ses produits sur le web</a></li>
+                        <li><a href="#" class="text-white-50">Se positionner sur Google</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="bg-white">
+            <div class="text-center pt-3">
+                <p class="mb-0">&copy; Designed by John Doe</p>
+            </div>
+        </div>
+    </footer>
+
+      <!-- Bouton retour en haut -->
+    <button id="backToTop" class="btn btn-primary position-fixed">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
